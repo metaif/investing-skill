@@ -1,0 +1,19 @@
+{
+  "name": "investing-skill",
+  "owner": {
+    "name": "Owen Carter",
+    "email": "zhu1185056939@gmail.com"
+  },
+  "metadata": {
+    "description": "US stock investing knowledge base skill with 6-step decision tree and zero-dependency search.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "investing-skill",
+      "source": "./skills/investing-skill",
+      "description": "314-episode US stock investing system with 6-step decision tree and zero-dependency search.",
+      "version": "1.0.0"
+    }
+  ]
+}
